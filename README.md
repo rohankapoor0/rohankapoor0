@@ -1,63 +1,69 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:080B12,55:101B2D,100:172B4D&text=ROHAN%20KAPOOR&fontColor=F5F7FA&fontSize=46&fontAlignY=43&desc=AI%2FML%20ENGINEER%20%C2%B7%20DEVELOPER%20%C2%B7%20BUILDER&descAlignY=68&descSize=14&animation=fadeIn" alt="Rohan Kapoor — AI/ML Engineer, Developer, Builder" width="100%" />
-<a href="https://rohankapoor0.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/rohankapoor-420689314/"><img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-<a href="mailto:rohankapoor2460@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:080B12,55:101B2D,100:172B4D&text=ROHAN%20KAPOOR&fontColor=F5F7FA&fontSize=46&fontAlignY=43&desc=AI%2FML%20ENGINEER%20%C2%B7%20DEVELOPER%20%C2%B7%20BUILDER&descAlignY=68&descSize=14&animation=fadeIn" alt="Rohan Kapoor — AI/ML Engineer, Developer, Builder" width="100%" />
 
+  <br /><br />
 
+  <a href="https://rohankapoor0.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/rohankapoor0/"><img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="mailto:rohankapoor2460@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+</div>
 
-I build practical AI systems, developer tools, and products that solve real-world problems.
+<br />
 
-Mumbai, India · B.Tech Computer Science (AI & ML) · Atlas SkillTech University
-</div>About
-I'm a third-year Computer Science (AI & ML) student interested in the intersection of artificial intelligence, intelligent systems, and product engineering. Over the past two years, I've explored ideas across AI agents, LLM applications, recommendation systems, machine learning, business intelligence, macOS utilities, and consumer-facing apps.
+### About
 
-I enjoy taking ideas from concept to working software — experimenting with emerging technologies, designing useful workflows, and building applications with a focus on usability and real-world impact.
-- Building with LLMs, agentic workflows, RAG, and applied machine learning
-- Interested in AI engineering, full-stack development, MLOps, and system design
-- Exploring how intelligent software can make everyday workflows simpler
-Experience
-AI/ML Engineer Intern — Tata Consultancy Services (TCS)
-July 2026 – September 2026
-- Contributed to financial forecasting and workforce analytics solutions, including data preprocessing, feature engineering, model training, tuning, and deployment.
-- Worked with Python, XGBoost, LightGBM, and Monte Carlo simulation.
-- Designed enterprise AI-agent workflows on Gemini Enterprise for research and productivity automation.
-Software Developer Intern — Sypha
-October 2025 – February 2026
-- Built an AI-powered VS Code extension using Python, TypeScript/JavaScript, and LLM APIs.
-- Benchmarked LLM performance across latency, memory, compute cost, and efficiency.
-- Evaluated optimization and scaling strategies for production AI deployments.
-System Design Intern — KOPSCO Systems
-June 2026 – July 2026
-- Designed microservices architecture, API flows, and database/ER models for an order management system.
-- Worked with Google OAuth/OIDC, Passkeys, and WebAuthn authentication flows.
-- Created system architecture and workflow diagrams.
-Tech stack
-<div align="center">Languages
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css" alt="Python, Java, C++, JavaScript, TypeScript, HTML, CSS" />
-AI / ML · Backend · Data
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,fastapi,flask,nodejs" alt="TensorFlow, PyTorch, scikit-learn, FastAPI, Flask, Node.js" />
-Databases · Cloud · Tools
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,firebase,aws,azure,gcp,docker,kubernetes,git,github,figma" alt="MySQL, MongoDB, PostgreSQL, Supabase, Firebase, AWS, Azure, Google Cloud, Docker, Kubernetes, Git, GitHub, Figma" /></div>
-Additional tools and technologies: LangChain, MCP, n8n, XGBoost, LightGBM, Jenkins, Kafka, Apache Cassandra, Pinecone, Vercel, MATLAB, Jupyter, and Claude Code.
-GitHub activity
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=rohankapoor0&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" /></div>Education & recognition
-- B.Tech, Computer Science (AI & ML) — Atlas SkillTech University · 2024–2028
-- CGPA: 9.2/10 (average across four semesters)
-- Gold Medalist, National Cyber Olympiad — two consecutive years
-- Silver Medalist, National Science Olympiad — two times
-- Reached 10,000 YouTube subscribers
-- Technical Engineer, Team Airavat — ISDC Drone Competition, Manipal University
-Certifications
-- Introduction to Generative AI — Google
-- Prompt Engineering with GitHub Copilot — Microsoft
-- Google Cloud Computing Foundations: Networking & Security — Google
-- ChatGPT Prompt Engineering for Developers — OpenAI
-- Fundamentals of Machine Learning and Artificial Intelligence — AWS
-<div align="center">Let's connect
-<a href="https://rohankapoor0.github.io/portfolio/">Portfolio</a> ·
-<a href="https://www.linkedin.com/in/rohankapoor-420689314/">LinkedIn</a> ·
-<a href="mailto:rohankapoor2460@gmail.com">Email</a> ·
-<a href="https://github.com/rohankapoor0">GitHub</a>
+Third-year B.Tech Computer Science (AI & ML) student at **Atlas SkillTech University**, based in Mumbai, India. Focused on **Agentic AI, LLMs, MLOps, and System Design**—turning models into fast, usable software.
 
-Always building. Always learning.
-<img src="https://capsule-render.vercel.app/api?type=rect&height=70&section=footer&color=0:172B4D,100:080B12" alt="" width="100%" /></div>
+---
+
+### Experience
+
+- **AI/ML Engineer Intern** @ **Tata Consultancy Services (TCS)** — Financial forecasting, workforce analytics, and enterprise AI agents
+- **System Design Intern** @ **KOPSCO Systems** — Microservices architecture, API flows, and OAuth/WebAuthn authentication
+- **Software Developer Intern** @ **Sypha** — AI-powered VS Code extension and LLM latency/scalability benchmarking
+
+---
+
+### Tech Stack
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-111827?style=flat-square&logo=swift&logoColor=white)
+
+**AI & ML**  
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-111827?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-111827?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-111827?style=flat-square&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
+![XGBoost](https://img.shields.io/badge/XGBoost-111827?style=flat-square)
+![LightGBM](https://img.shields.io/badge/LightGBM-111827?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-111827?style=flat-square&logo=tensorflow&logoColor=white)
+
+**Frameworks & DevOps**  
+![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-111827?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-111827?style=flat-square&logo=flask&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-111827?style=flat-square&logo=tauri&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-111827?style=flat-square&logo=swift&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-111827?style=flat-square&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-111827?style=flat-square&logo=githubactions&logoColor=white)
+
+**Cloud & Databases**  
+![AWS](https://img.shields.io/badge/AWS-111827?style=flat-square&logo=amazonwebservices&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-111827?style=flat-square&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-111827?style=flat-square&logo=microsoftazure&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=flat-square&logo=mongodb&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-111827?style=flat-square)
+![Supabase](https://img.shields.io/badge/Supabase-111827?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-111827?style=flat-square&logo=firebase&logoColor=white)
+
+<br />
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:080B12,55:101B2D,100:172B4D&text=Browse%20my%20repositories%20below%20%C2%B7%20Always%20open%20to%20collaborate&fontColor=CBD5E1&fontSize=12&fontAlignY=52" alt="Footer" width="100%" />
+</div>

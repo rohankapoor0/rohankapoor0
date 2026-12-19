@@ -9,35 +9,30 @@
 
 ---
 
-### About Me
+### About
 
-I'm a third-year **B.Tech Computer Science (AI & ML)** student at **Atlas SkillTech University** in Mumbai (`9.2 CGPA`, 4-semester average), focused on turning ML and LLM research into fast, reliable, production-ready software.
+I'm Rohan, a third-year B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning at Atlas SkillTech University, Mumbai.
 
-My work sits at the intersection of **Agentic AI, applied ML, and systems engineering**—from building low-latency MCP routing proxies and enterprise AI workflows to architecting microservices and shipping full-stack web and native apps.
+I am interested in the intersection of artificial intelligence and software engineering, particularly in building intelligent systems that solve practical problems. My work and learning revolve around exploring new technologies, experimenting with different approaches, and developing applications from concept to deployment.
 
-- 📍 **Based in:** Mumbai, India
+I enjoy working with AI models, exploring LLM-based applications, and understanding how intelligent systems can be made more efficient, reliable, and useful in real-world environments.
 
----
+### What I Work On
 
-### Core Focus Areas
+- **Artificial Intelligence & Machine Learning** — Understanding models, experimentation, and practical AI applications.
+- **Generative AI & LLMs** — Exploring language models, RAG architectures, and agentic workflows.
+- **AI Engineering** — Building, integrating, and deploying AI-powered applications.
+- **Software Engineering** — Backend development, application architecture, and building reliable systems.
+- **MLOps** — Exploring model evaluation, deployment pipelines, and the engineering behind production-ready ML systems.
 
-| Domain | What I Build |
-| :--- | :--- |
-| **Agentic AI & LLMs** | Enterprise AI agents, RAG pipelines, MCP integrations, prompt engineering, and LLM latency/cost benchmarking |
-| **Applied ML & MLOps** | Financial forecasting, workforce analytics, XGBoost/LightGBM, Monte Carlo simulation, ETL pipelines, and Dockerized deployments |
-| **Systems & Full-Stack** | Microservices, API design, OAuth/OIDC/Passkeys/WebAuthn, and end-to-end web & macOS/iOS applications |
+### Beyond the Classroom
 
----
+Alongside my academic pursuits, I spend time experimenting with emerging technologies, exploring new ideas, and developing independent applications. I value hands-on learning and enjoy taking concepts beyond theory into working implementations.
 
-### Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=white) ![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-111827?style=flat-square&logo=swift&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5&logoColor=white) |
-| **AI, ML & Data** | ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-111827?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-111827?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-111827?style=flat-square&logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-111827?style=flat-square&logo=n8n&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-111827?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-111827?style=flat-square) ![TensorFlow](https://img.shields.io/badge/TensorFlow-111827?style=flat-square&logo=tensorflow&logoColor=white) ![Monte Carlo](https://img.shields.io/badge/Monte%20Carlo-111827?style=flat-square) |
-| **Frameworks** | ![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-111827?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-111827?style=flat-square&logo=flask&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-111827?style=flat-square&logo=tauri&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-111827?style=flat-square&logo=swift&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-111827?style=flat-square&logo=apachemaven&logoColor=white) |
-| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-111827?style=flat-square&logo=amazonwebservices&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-111827?style=flat-square&logo=googlecloud&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-111827?style=flat-square&logo=microsoftazure&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-111827?style=flat-square&logo=kubernetes&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-111827?style=flat-square&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-111827?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=white) ![Kafka](https://img.shields.io/badge/Apache%20Kafka-111827?style=flat-square&logo=apachekafka&logoColor=white) |
-| **Databases & Tools** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-111827?style=flat-square&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=flat-square&logo=mongodb&logoColor=white) ![Cassandra](https://img.shields.io/badge/Cassandra-111827?style=flat-square&logo=apachecassandra&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-111827?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-111827?style=flat-square&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-111827?style=flat-square&logo=firebase&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-111827?style=flat-square&logo=figma&logoColor=white) |
+I'm particularly interested in how AI is evolving and the opportunities it creates for building better software, smarter tools, and more accessible technology.
 
 ---
 
+<p align="center">
+  <sub>Learning continuously. Building thoughtfully.</sub>
+</p>

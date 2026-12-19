@@ -5,10 +5,6 @@
 
   <a href="https://rohankapoor0.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/rohankapoor0/"><img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="mailto:rohankapoor2460@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-</div>
-
-<br />
 
 ## About Me
 
@@ -29,25 +25,6 @@ My work sits at the intersection of **Agentic AI, applied ML, and systems engine
 | **Agentic AI & LLMs** | Enterprise AI agents, RAG pipelines, MCP integrations, prompt engineering, and LLM latency/cost benchmarking |
 | **Applied ML & MLOps** | Financial forecasting, workforce analytics, XGBoost/LightGBM, Monte Carlo simulation, ETL pipelines, and Dockerized deployments |
 | **Systems & Full-Stack** | Microservices architecture, API design, OAuth/OIDC/Passkeys/WebAuthn, and end-to-end web & macOS/iOS applications |
-
----
-
-## Experience
-
-### **AI/ML Engineer Intern** · Tata Consultancy Services (TCS)
-*July 2026 – September 2026*
-- Engineered end-to-end AI/ML solutions for financial forecasting and workforce analytics—handling data preprocessing, feature engineering, model training, hyperparameter tuning, backend APIs, and deployment using **Python, XGBoost, LightGBM, and Monte Carlo simulation**.
-- Designed and built enterprise AI agents on the **Gemini Enterprise Agent** platform, automating workflows across company research, email, stock analysis, Excel, Microsoft Teams, and calendar operations.
-
-### **System Design Intern** · KOPSCO Systems
-*June 2026 – July 2026*
-- Architected microservices, API flows, and database/ER models for an order management system.
-- Implemented modern authentication flows using **Google OAuth/OIDC, Passkeys, and WebAuthn**, alongside system architecture and workflow diagrams.
-
-### **Software Developer Intern** · Sypha
-*October 2025 – February 2026*
-- Built an AI-powered **VS Code extension** using Python, TypeScript/JavaScript, and LLM APIs.
-- Benchmarked LLM performance and scalability across latency, memory footprint, compute cost, and model efficiency to recommend production optimization strategies.
 
 ---
 
@@ -101,29 +78,3 @@ My work sits at the intersection of **Agentic AI, applied ML, and systems engine
 ![Supabase](https://img.shields.io/badge/Supabase-111827?style=flat-square&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-111827?style=flat-square&logo=firebase&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-111827?style=flat-square&logo=figma&logoColor=white)
-
----
-
-## Certifications
-
-- **Fundamentals of Machine Learning and Artificial Intelligence** — AWS
-- **Google Cloud Computing Foundations: Networking & Security** — Google
-- **Introduction to Generative AI** — Google
-- **ChatGPT Prompt Engineering for Developers** — OpenAI
-- **Prompt Engineering with GitHub Copilot** — Microsoft
-
----
-
-## Achievements & Beyond Code
-
-- 🥇 **2× Gold Medalist** — National Cyber Olympiad *(two consecutive years)*
-- 🥈 **2× Silver Medalist** — National Science Olympiad
-- 🎬 **10,000+ Subscribers** — YouTube content creator
-- 🚁 **Team Airavat (ISDC Drone Competition)** — Technical Engineer at MIT Manipal, working on drone design, system integration, and performance optimization
-- 🤝 **Community Service** — Volunteer with Bharat Seva Ashram Sangha, Navi Mumbai
-
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:080B12,55:101B2D,100:172B4D&text=Explore%20my%20repositories%20below%20%C2%B7%20Open%20to%20collaborations%20%26%20opportunities&fontColor=CBD5E1&fontSize=12&fontAlignY=52" alt="Footer" width="100%" />
-</div>
